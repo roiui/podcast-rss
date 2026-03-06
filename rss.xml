@@ -12,8 +12,8 @@
     <item>
       <title>单集标题</title>
       <enclosure url="音频文件URL" length="文件大小（字节）" type="audio/mpeg" /> <!-- 必填：音频格式必须是MP3/M4A，type对应正确 -->
-      <pubDate>发布时间（RFC822格式，如：Wed, 10 Jan 2024 12:00:00 +0800）</pubDate> <!-- 必填 -->
-      <itunes:duration>音频时长（如：01:23:45 或 8345秒）</itunes:duration> <!-- 必填 -->
+      <pubDate>Wed, 10 Jan 2024 12:00:00 +0800</pubDate> <!-- 必填 -->
+      <itunes:duration>00:00:59</itunes:duration> <!-- 必填 -->
     </item>
   </channel>
 </rss>
