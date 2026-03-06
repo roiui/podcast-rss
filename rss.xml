@@ -1,21 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>你的播客名称</title>
-    <link>https://你的播客主页</link>
-    <description>播客简介</description>
-    <itunes:author>你的名字</itunes:author>
-    <itunes:image href="https://封面图链接.jpg"/>
-    <itunes:category text="科技"/> <!-- 小宇宙支持的分类 -->
+    <title>你的播客标题</title>          <!-- 必填 -->
+    <link>你的播客官网URL</link>         <!-- 必填 -->
+    <description>播客描述（纯文本，不超过4000字符）</description> <!-- 必填 -->
+    <itunes:title>你的播客标题</itunes:title> <!-- 推荐，和<title>一致 -->
+    <itunes:author>作者/主播名</itunes:author> <!-- 必填 -->
+    <itunes:type>episodic</itunes:type> <!-- 必填：episodic（单集）或 serial（连载） -->
+    <itunes:image href="封面图URL" />    <!-- 必填：图片尺寸1400x1400/1600x1600，JPG/PNG -->
     
-    <!-- 新单集会被小宇宙自动抓取 -->
+    <!-- 至少1个<item>（单集） -->
     <item>
       <title>单集标题</title>
-      <description>单集简介（支持 Markdown）</description>
-      <pubDate>2026-03-05T21:00:00+08:00</pubDate> <!-- 发布时间 -->
-      <enclosure url="https://音频文件直链.mp3" length="文件大小（字节）" type="audio/mpeg"/>
-      <guid isPermaLink="false">唯一标识（如 UUID）</guid>
-      <itunes:duration>00:05:30</itunes:duration> <!-- 音频时长 -->
+      <enclosure url="音频文件URL" length="文件大小（字节）" type="audio/mpeg" /> <!-- 必填：音频格式必须是MP3/M4A，type对应正确 -->
+      <pubDate>发布时间（RFC822格式，如：Wed, 10 Jan 2024 12:00:00 +0800）</pubDate> <!-- 必填 -->
+      <itunes:duration>音频时长（如：01:23:45 或 8345秒）</itunes:duration> <!-- 必填 -->
     </item>
   </channel>
 </rss>
