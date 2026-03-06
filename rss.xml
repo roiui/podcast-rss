@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>你的播客名称</title>
+    <link>https://你的播客主页</link>
+    <description>播客简介</description>
+    <itunes:author>你的名字</itunes:author>
+    <itunes:image href="https://封面图链接.jpg"/>
+    <itunes:category text="科技"/> <!-- 小宇宙支持的分类 -->
+    
+    <!-- 新单集会被小宇宙自动抓取 -->
+    <item>
+      <title>单集标题</title>
+      <description>单集简介（支持 Markdown）</description>
+      <pubDate>2026-03-05T21:00:00+08:00</pubDate> <!-- 发布时间 -->
+      <enclosure url="https://音频文件直链.mp3" length="文件大小（字节）" type="audio/mpeg"/>
+      <guid isPermaLink="false">唯一标识（如 UUID）</guid>
+      <itunes:duration>00:05:30</itunes:duration> <!-- 音频时长 -->
+    </item>
+  </channel>
+</rss>
